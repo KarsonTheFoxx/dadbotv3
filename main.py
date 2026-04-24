@@ -34,10 +34,6 @@ INTENTS.reactions = True
 INTENTS.guilds = True
 bot = commands.InteractionBot(intents=INTENTS, command_sync_flags=commands.CommandSyncFlags(sync_commands_debug=True))
 
-@bot.slash_command(name="test", guild_ids=[1484075374399983666], install_types=[ApplicationInstallTypes.guild])
-async def test(inter):
-    await inter.response.send_message("Test")
-
 async def main(TOKEN:str):
     bot.load_extensions("./plugins")
     await bot.start(TOKEN)
