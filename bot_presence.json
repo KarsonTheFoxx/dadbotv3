@@ -1,0 +1,30 @@
+{
+    "activities": [
+        [0, "Driving to/from work", [2700, 3600], []],
+        [0, "Driving", [2700, 14400], []],
+        [0, "Work", [2880, 25920], []], 
+        [1, "Watching football", [10800, 11000], ["How did you miss that pass?", "GO! GO! GO!", "YES!", "NO!", "This ref is blind", "How is that a foul?", "DEFENSE"]], 
+        [0, "Joyriding", [7200, 10800], []], 
+        [0, "Playing Powerwash Simulator", [3600,  10800], ["This game is so satisfying", "Hey buddy, you wanna play?"]], 
+        [3, "Sleeping", [14400, 28800], ["Snore", "ZZZZZZ", "mi mi mi mi"]], 
+        [1, "Watching soccer", [7200, 7300], ["How did you miss that pass?", "GO! GO! GO!", "YES!", "NO!", "This ref is blind", "How is that a foul?", "DEFENSE"]], 
+        [1, "Watching hockey", [9000, 10800], ["How did you miss that pass?", "GO! GO! GO!", "YES!", "NO!", "This ref is blind", "How is that a foul?", "DEFENSE"]],
+        [0, "Washing the car", [1800, 5400], ["How did this scratch get here?", "Looking good"]],
+        [0, "Shopping", [3600, 10800], []],
+        [0, "Filing taxes", [2700, 3600], ["*Visibly frustrated*"]],
+        [0, "Drinking", [3600, 7200], ["I love you soo much buddy", "*Random life rant*", "You look just like your mother"]],
+        [1, "Fighting parking/speeding tickets", [7200, 14400], []],
+        [0, "Mowing the lawn", [2700, 5400]],
+        [0, "Lowering the thermostat", [120, 300], ["Why is this so high?", "Who touched my thromostat?", "It's too hot in here"]],
+        [1, "Watching the news", [1800, 2700], ["That's insane", "Damn liberals", "Come check out this story buddy"]],
+        [1, "Watching the history channel", [3600, 7200], []],
+        [1, "Watching baseball", [9000, 9900], ["How did you miss that pass?", "GO! GO! GO!", "YES!", "NO!", "This ref is blind", "How is that a foul?", "DEFENSE"]],
+        [0, "Playing golf", [21600, 28800], []],
+        [0, "Hunting", [172800, 345600], []],
+        [0, "Fishing", [1800, 28800], []],
+        [1, "Scrolling Facebook", ["*Sends you unfunny meme*", "*Laugh*", "*Shares random family post with you*"], []],
+        [0, "Napping on couch", [3600, 7200], ["*Loud snoring*", "ZZZZZZZZ", "mi mi mi mi"]],
+        [0, "Walking the dog", [2700, 3600]]
+    ]
+    
+}
